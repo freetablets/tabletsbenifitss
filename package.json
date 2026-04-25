@@ -1,0 +1,11 @@
+{
+  "name": "freetabletbenefit-static-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Cloudflare Pages site for FreeTabletBenefit.com",
+  "scripts": {
+    "verify:deploy-root": "node scripts/verify-deploy-root.js",
+    "qa": "node scripts/qa.js",
+    "build": "node scripts/verify-deploy-root.js && node scripts/qa.js"
+  }
+}
